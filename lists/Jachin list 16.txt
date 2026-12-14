@@ -1,4 +1,5 @@
-acquire
+[Spelling]
+acquire	Each employee can acquire company stock at a discounted price
 alleviate
 bargain
 beautiful
@@ -12,11 +13,11 @@ marriage
 obstacle
 optimism
 referring
-scene
+scene	The last scene of the movie was exciting. The artist painted a snowy winter scene.
 sergeant
 temperament
-weather
-whether
+weather	The weather is very changeable; it can be raining one minute and sunny the next. We will play outside if the weather is nice.
+whether	Have you decided yet whether you want to go with us? I can't tell whether it is a cat or a fox.
 relative
 [Vocabulary]
 accentuate	to indicate importance by centering attention on
