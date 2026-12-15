@@ -1,0 +1,32 @@
+[Spelling]
+disease
+medicine
+physician
+pharmacy
+surgeon
+ambulance
+patient
+physical
+prescription	A prescription is for glasses and contacts
+stomachache	huts yo stomach
+pneumonia	Venus' air and atmosphere
+fracture	a small break in a bone
+appendicitis
+sanitary
+tonsillitis
+virus
+lab
+therapy
+remedy
+improve
+hospital
+infection
+clinic
+Phat Gus	DA BEST SQUIRREL EVER!!!!!
+Ezekiel
+Daniel
+[Vocabulary]
+doc	a child's doctor
+orthopedics	meds that heal bones
+hygiene	rules of health
+vacation	a trip
