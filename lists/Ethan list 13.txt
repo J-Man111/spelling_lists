@@ -1,4 +1,3 @@
-[Spelling]
 disease
 medicine
 physician
@@ -7,10 +6,10 @@ surgeon
 ambulance
 patient
 physical
-prescription	A prescription is for glasses and contacts
-stomachache	huts yo stomach
-pneumonia	Venus' air and atmosphere
-fracture	a small break in a bone
+prescription
+stomachache
+pneumonia
+fracture
 appendicitis
 sanitary
 tonsillitis
@@ -22,7 +21,7 @@ improve
 hospital
 infection
 clinic
-Phat Gus	DA BEST SQUIRREL EVER!!!!!
+Phat Gus
 Ezekiel
 Daniel
 [Vocabulary]
